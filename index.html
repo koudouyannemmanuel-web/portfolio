@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de Koudou Yann Emmanuel, étudiant en informatique à Abidjan.">
+  <title>Koudou Yann Emmanuel - Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="site-header">
+    <a class="brand" href="#accueil" aria-label="Retour à l'accueil">
+      <span>KY</span>
+    </a>
+
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#apropos">01 / À propos</a>
+      <a href="#projets">02 / Projets</a>
+      <a href="#competences">03 / Compétences</a>
+      <a href="#contact">04 / Contact</a>
+    </nav>
+
+    <details class="mobile-menu">
+      <summary aria-label="Ouvrir le menu de navigation">
+        <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+        Menu
+      </summary>
+      <nav class="mobile-menu-links" aria-label="Navigation mobile">
+        <a href="#apropos">À propos</a>
+        <a href="#projets">Projets</a>
+        <a href="#competences">Compétences</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </details>
+  </header>
+
+  <main id="contenu">
+    <section class="hero" id="accueil">
+      <p class="hero-status"><span></span> Étudiant en 2e année d'informatique - Abidjan</p>
+
+      <h1>
+        <span>Koudou</span>
+        <span>Yann</span>
+        <span>Emmanuel</span>
+      </h1>
+
+      <div class="terminal">
+        <div class="terminal-bar">
+          <span></span>
+          <span></span>
+          <span></span>
+          <p>yann_terminal.exe</p>
+        </div>
+        <div class="terminal-body">
+          <p><span class="prompt">yann@abidjan</span>:~$ whoami</p>
+          <p class="typing">Salut, moi c'est Yann.</p>
+          <p>Étudiant en informatique, passionné par l'IA, le code et la cybersécurité.</p>
+          <p><span class="prompt">yann@abidjan</span>:~$ <span class="cursor"></span></p>
+        </div>
+      </div>
+
+      <a class="whatsapp-button" href="https://wa.me/2250508738324" target="_blank" rel="noopener noreferrer">
+        Me contacter sur WhatsApp
+        <span aria-hidden="true">↗</span>
+      </a>
+    </section>
+
+    <section class="section" id="apropos">
+      <p class="section-number">01</p>
+      <div>
+        <p class="eyebrow">À propos</p>
+        <h2>Ce que j'apprends.</h2>
+      </div>
+      <div class="learning-grid">
+        <article>
+          <span>01</span>
+          <h3>Programmation</h3>
+          <p>Python, JavaScript, HTML et CSS.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Applications</h3>
+          <p>Création d'interfaces avec React et utilisation d'API.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Cybersécurité</h3>
+          <p>Apprentissage des bases du pentesting et de la sécurité informatique.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="projets">
+      <p class="section-number">02</p>
+      <div>
+        <p class="eyebrow">Projets</p>
+        <h2>Ce que je construis.</h2>
+      </div>
+      <article class="featured-project">
+        <div class="project-index">01</div>
+        <div>
+          <p class="project-type">Projet d'apprentissage</p>
+          <h3>Mon Portfolio</h3>
+          <p>Un espace pour présenter mon apprentissage, mes projets et mes objectifs de stage.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="section" id="competences">
+      <p class="section-number">03</p>
+      <div>
+        <p class="eyebrow">Compétences</p>
+        <h2>Mon environnement.</h2>
+      </div>
+      <ul class="skills">
+        <li><span>01</span> JavaScript</li>
+        <li><span>02</span> HTML / CSS</li>
+        <li><span>03</span> MySQL</li>
+        <li><span>04</span> Notions d'IA</li>
+      </ul>
+    </section>
+
+    <section class="contact" id="contact">
+      <p class="eyebrow">04 / Contact</p>
+      <h2>Construisons la suite.</h2>
+      <div class="contact-links">
+        <a href="https://wa.me/2250508738324" target="_blank" rel="noopener noreferrer">WhatsApp <span>↗</span></a>
+        <a href="mailto:koudouyannemmanuel@gmail.com">Email <span>↗</span></a>
+        <a href="https://github.com/koudouyannemmanuel-web" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>KOUDOU YANN EMMANUEL</p>
+    <p>2026 - Abidjan</p>
+  </footer>
+  <script>
+    const menu = document.querySelector(".mobile-menu");
+
+    if (menu) {
+      document.querySelectorAll(".mobile-menu-links a").forEach((link) => {
+        link.addEventListener("click", () => {
+          menu.removeAttribute("open");
+        });
+      });
+    }
+  </script>
+</body>
+</html>
